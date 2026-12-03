@@ -32,7 +32,7 @@ spec:
           args:
             - |
               for attempt in $(seq 1 30); do
-                if wget -qO- http://frontend:80/ | grep -q 'Day 5 Frontend OK'; then
+                if wget -qO- http://frontend:80/ | grep -q 'Day 5 Frontend revision-v2'; then
                   echo "Frontend smoke test passed"
                   exit 0
                 fi
