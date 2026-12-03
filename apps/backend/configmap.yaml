@@ -18,7 +18,7 @@ data:
       </head>
       <body>
         <h1>Day 5 Backend OK</h1>
-        <p>Backend revision: backend-v1</p>
+        <p>Backend revision: backend-v2</p>
         <p>Reconciled from Git by Argo CD.</p>
       </body>
     </html>
