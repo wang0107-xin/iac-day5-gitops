@@ -1,0 +1,11 @@
+.env
+*.log
+*.pem
+*.key
+*.retry
+*.tfstate
+*.tfstate.*
+*.tfplan*
+kubeconfig
+admin.conf
+crash.log
