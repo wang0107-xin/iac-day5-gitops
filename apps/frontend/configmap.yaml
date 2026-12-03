@@ -17,7 +17,7 @@ data:
         <title>Day 5 Frontend</title>
       </head>
       <body>
-        <h1>Day 5 Frontend revision-v2</h1>
+        <h1>Day 5 Frontend HOOK-FAIL</h1>
         <p>Deployed and reconciled by Argo CD.</p>
         <p>Namespace: iac-frontend</p>
       </body>
