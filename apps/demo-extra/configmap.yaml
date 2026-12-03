@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: demo-extra-html
+  namespace: iac-demo-extra
+  annotations:
+    argocd.argoproj.io/sync-wave: "-2"
+  labels:
+    app.kubernetes.io/name: demo-extra
+    app.kubernetes.io/part-of: iac-day5
+data:
+  index.html: |
+    <!doctype html>
+    <html lang="zh-CN">
+      <head>
+        <meta charset="utf-8">
+        <title>Day 5 Demo Extra</title>
+      </head>
+      <body>
+        <h1>Day 5 Demo Extra OK</h1>
+        <p>Demo Extra revision: demo-extra-v1</p>
+        <p>Reconciled from Git by Argo CD.</p>
+      </body>
+    </html>
