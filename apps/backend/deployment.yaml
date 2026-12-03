@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: docker.io/library/nginx:1.27.5-does-not-exist
+          image: docker.io/library/nginx:1.27.5-alpine
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
